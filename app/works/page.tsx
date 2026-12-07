@@ -30,7 +30,7 @@ const worksData = [
   },
   {
     is_active: true,
-    title: "LangGO - Belajar Bahasa ()",
+    title: "LangGO - Belajar Bahasa",
     description: "An interactive vocabulary management and language-learning web application designed to help users effortlessly capture and master new words. By leveraging built-in OCR technology, users can automatically extract text from photos, while simply inputting a word triggers auto-generated meanings and contextual usage examples. Complete with an interactive flashcard system for active recall, it provides an efficient, streamlined solution for self-learners looking to collect and retain vocabulary encountered in books, digital media, or daily life. - AI-assisted development",
     link: "https://lang-go-drab.vercel.app",
     github: "",
@@ -57,7 +57,7 @@ const worksData = [
     ]
   },
   {
-    is_active: false,
+    is_active: true,
     title: "Web Based Online Exam Application",
     description: `I developed the front-end of a web-based online examination platform. The system’s main feature is automated monitoring during exams using WebSocket technology, ensuring real-time supervision. My role in this project focused on migrating the front-end from Vue.js to React.js while implementing a newly redesigned user interface to improve usability and user experience.`,
     link: "",

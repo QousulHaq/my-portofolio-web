@@ -84,7 +84,7 @@ const Navbar = ({ children }: { children: React.ReactNode }) => {
                             },
                         }}
                     >
-                        <Link href="https://drive.google.com/file/d/18qPH4m88pk5V1tUSEc1QSCUUn-pfTzuL/view?usp=sharing" target="_blank">
+                        <Link href="https://drive.google.com/file/d/1p_WtZ5zX7KyeCpuFjJTzpUct3MKI9WnH/view?usp=sharing" target="_blank">
                             <ul className='list-disc list-inside'>
                                 <li className='font-medium text-xs lg:text-sm leading-3 md:leading-7'>
                                     Curriculum vitae
